@@ -1,0 +1,1 @@
+A member can borrow maximum 3 books at a time.
